@@ -24,7 +24,7 @@ export default function ProductDetailsScreen() {
   useEffect(() => {
     const fetchProduct = async () => {
       try {
-        const response = await api.get(/products/${id});
+        const response = await api.get(`/products/${id}`);
         setProduct(response.data.product);
       } catch (err: any) {
         setError(

@@ -96,75 +96,105 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
-    padding: 24,
+    backgroundColor: '#F7F5EF',
+    paddingHorizontal: 24,
+    paddingVertical: 40,
     justifyContent: 'center',
   },
+
   logo: {
-    fontSize: 34,
-    fontWeight: 'bold',
-    color: '#c65402',
+    fontSize: 36,
+    fontWeight: '800',
+    color: '#17243A',
     textAlign: 'center',
+    letterSpacing: -1,
   },
+
   subtitle: {
     textAlign: 'center',
-    color: '#666',
-    marginBottom: 35,
+    color: '#737B87',
+    fontSize: 14,
+    marginTop: 6,
+    marginBottom: 32,
   },
+
   card: {
-    backgroundColor: '#fff',
+    backgroundColor: '#FFFFFF',
     padding: 25,
-    borderRadius: 16,
-    elevation: 3,
+    borderRadius: 22,
+    borderWidth: 1,
+    borderColor: '#ECE8DE',
+    elevation: 4,
+    shadowColor: '#17243A',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.08,
+    shadowRadius: 16,
   },
+
   heading: {
-    fontSize: 24,
-    fontWeight: 'bold',
+    fontSize: 25,
+    fontWeight: '800',
+    color: '#17243A',
     marginBottom: 8,
   },
+
   description: {
-    color: '#666',
-    marginBottom: 22,
+    color: '#737B87',
+    fontSize: 14,
+    marginBottom: 25,
+    lineHeight: 21,
   },
+
   input: {
-    backgroundColor: '#f5f5f5',
-    padding: 15,
-    borderRadius: 10,
+    backgroundColor: '#FBFAF7',
+    padding: 16,
+    borderRadius: 12,
     marginBottom: 15,
     borderWidth: 1,
-    borderColor: '#ddd',
+    borderColor: '#E8E2D5',
+    color: '#17243A',
+    fontSize: 15,
   },
+
   button: {
-    backgroundColor: '#c65402',
-    padding: 16,
-    borderRadius: 10,
+    backgroundColor: '#F5A34B',
+    padding: 17,
+    borderRadius: 12,
     alignItems: 'center',
+    marginTop: 8,
+    elevation: 2,
   },
+
   disabledButton: {
     opacity: 0.6,
   },
+
   buttonText: {
-    color: '#fff',
-    fontWeight: 'bold',
+    color: '#17243A',
+    fontWeight: '800',
     fontSize: 16,
   },
+
   registerContainer: {
     flexDirection: 'row',
     justifyContent: 'center',
-    marginTop: 22,
+    marginTop: 24,
     flexWrap: 'wrap',
   },
+
   registerText: {
-    color: '#666',
+    color: '#737B87',
   },
+
   registerLink: {
-    color: '#c65402',
-    fontWeight: 'bold',
+    color: '#D87929',
+    fontWeight: '800',
   },
+
   footer: {
     textAlign: 'center',
-    color: '#999',
-    marginTop: 35,
+    color: '#8A8F96',
+    marginTop: 32,
     fontSize: 12,
   },
 });
